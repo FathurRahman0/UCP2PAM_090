@@ -15,3 +15,10 @@ data class LoginRequest(
     val email: String,
     val password: String
 )
+
+// Respons data user
+data class UserResponse(
+    val id: String,
+    val username: String,
+    val email: String? = null
+)
