@@ -22,3 +22,9 @@ data class UserResponse(
     val username: String,
     val email: String? = null
 )
+
+// Respons registrasi
+data class RegisterResponse(
+    val message: String,
+    val data: UserResponse
+)
