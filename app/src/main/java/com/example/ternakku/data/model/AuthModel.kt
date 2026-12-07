@@ -9,3 +9,9 @@ data class RegisterRequest(
     val email: String,
     val password: String
 )
+
+// Data untuk login
+data class LoginRequest(
+    val email: String,
+    val password: String
+)
