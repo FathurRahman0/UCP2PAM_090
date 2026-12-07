@@ -14,3 +14,15 @@ data class Hewan(
     val harga: Int,
     val status: String
 )
+
+// Data untuk menambahkan hewan
+data class HewanRequest(
+    val nama: String,
+    val jenis: String,
+
+    @SerializedName("tanggal_lahir")
+    val tanggalLahir: String? = null,
+
+    val harga: Int,
+    val status: String = "tersedia"
+)
