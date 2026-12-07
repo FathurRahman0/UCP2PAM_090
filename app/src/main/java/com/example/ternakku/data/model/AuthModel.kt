@@ -28,3 +28,10 @@ data class RegisterResponse(
     val message: String,
     val data: UserResponse
 )
+
+// Respons login
+data class LoginResponse(
+    val message: String,
+    val token: String,
+    val user: UserResponse
+)
