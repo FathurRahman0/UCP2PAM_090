@@ -26,3 +26,9 @@ data class HewanRequest(
     val harga: Int,
     val status: String = "tersedia"
 )
+
+// Respons daftar hewan
+data class HewanListResponse(
+    val message: String,
+    val data: List<Hewan>
+)
