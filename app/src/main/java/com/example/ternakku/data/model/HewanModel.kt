@@ -32,3 +32,9 @@ data class HewanListResponse(
     val message: String,
     val data: List<Hewan>
 )
+
+// Respons satu data hewan
+data class HewanResponse(
+    val message: String,
+    val data: Hewan
+)
